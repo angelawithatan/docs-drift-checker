@@ -6,9 +6,9 @@ AI products ship every week. Help docs don't. Each launch leaves a trail of page
 
 Give this skill a launch post and your docs index. It gives you back:
 
-- 📋 **a ranked list of stale pages** (must-fix, should-fix, nice-to-have)
-- ✍️ **drafted edits** in each page's own format
-- 🎓 **a 2-minute "what's new" lesson** customers can read the day the feature ships
+- **a ranked list of stale pages** (must-fix, should-fix, nice-to-have)
+- **drafted edits** in each page's own format
+- **a 2-minute "what's new" lesson** customers can read the day the feature ships
 
 So the education team reviews and approves instead of hunting.
 
@@ -21,6 +21,12 @@ Here it is on a sample launch: a made-up project-management app ships **Recurrin
 👉 [Read the full report](examples/fictional-taskloop-recurring-templates/report.md), with drafted edits and the micro-lesson. Input: [launch-note.md](examples/fictional-taskloop-recurring-templates/launch-note.md).
 
 I've also run it on real public docs. It works best on any docs site that publishes an `llms.txt`.
+
+## Why I built this
+
+I'm Angela. I run Almost Peaceful, a relationship education organisation in Singapore, where I design and teach workshops and programmes. The hardest part of education was never writing the first version. It's keeping it true as things change.
+
+In customer education, that problem shows up every time a product ships. This skill is my take on making doc upkeep a system instead of a scramble.
 
 ## How to use it
 
@@ -40,11 +46,6 @@ Copy the `docs-drift-checker` folder into `~/.claude/skills/`, then ask the same
 4. **Drafts the edits,** marking anything inferred as `[confirm]` so nothing unverified ships.
 5. **Writes the lesson** using Scene → Struggle → Shift → So what, a storytelling structure I use in workshops.
 
-## Why I built this
-
-I'm Angela. I run Almost Peaceful, a relationship education organisation in Singapore, where I design and teach workshops and programmes. The hardest part of education was never writing the first version. It's keeping it true as things change.
-
-In customer education, that problem shows up every time a product ships. This skill is my take on making doc upkeep a system instead of a scramble.
 
 ## What's next
 - [ ] Run it automatically on every new release note (GitHub Action)
