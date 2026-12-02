@@ -24,7 +24,7 @@ I've also run it on real public docs. It works best on any docs site that publis
 
 ## Why I built this
 
-I'm Angela. I run Almost Peaceful, a relationship education organisation in Singapore, where I design and teach workshops and programmes. The hardest part of education was never writing the first version. It's keeping it true as things change.
+I'm Angela. I run Almost Peaceful, a relationship education organisation in Singapore and San Francisco, where I design and teach workshops and programmes. The hardest part of education was never writing the first version. It's keeping it true as things change.
 
 In customer education, that problem shows up every time a product ships. This skill is my take on making doc upkeep a system instead of a scramble.
 
